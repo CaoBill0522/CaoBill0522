@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="136" viewBox="0 0 400 136" role="img" aria-label="PixelOS for diting：给小米 12T Pro / K50 至尊版构建的Android 17 系统，支持 eSIM">
+<style>text{font-family:'Resource Han Rounded','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',-apple-system,'Segoe UI',sans-serif}</style>
+<g transform="translate(0 4)"><rect x=".5" y=".5" width="399" height="127" rx="16" fill="#ffffff" stroke="#e2ddcc"/>
+<rect x="20" y="22" width="56" height="56" rx="13" fill="#f3efe2"/><g fill="none" stroke="#80702a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="37" y="32" width="22" height="36" rx="5"/><path d="M45 62h6"/><path d="M44.500 43.500 41.500 47l3 3.500M51.500 43.500l3 3.500-3 3.500"/></g>
+<text x="94" y="40" font-size="17" font-weight="700" fill="#1a1a1a">PixelOS for diting</text>
+<text x="94" y="66" font-size="13.5" fill="#66625a">给小米 12T Pro / K50 至尊版构建的</text><text x="94" y="86" font-size="13.5" fill="#66625a">Android 17 系统，支持 eSIM</text>
+<circle cx="99" cy="107.500" r="4.500" fill="#89e051"/>
+<text x="110" y="112" font-size="12" fill="#1a1a1a">Shell</text>
+<text x="380" y="112" font-size="12" text-anchor="end" fill="#80702a">Android ROM</text></g>
+</svg>

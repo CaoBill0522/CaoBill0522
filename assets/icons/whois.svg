@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 平滑圆角方形（曲率连续，不是普通圆角） -->
+  <path fill="#b4532a" d="M16 1C26.6 1 31 5.4 31 16S26.6 31 16 31 1 26.6 1 16 5.4 1 16 1Z"/>
+  <!-- 地球 + 放大镜：查域名 -->
+  <g stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="14.5" cy="14.5" r="7" stroke-width="2"/>
+    <ellipse cx="14.5" cy="14.5" rx="2.9" ry="7" stroke-width="1.6"/>
+    <path d="M7.5 14.5h14" stroke-width="1.6"/>
+    <path d="M19.7 19.7 24 24" stroke-width="2.6"/>
+  </g>
+</svg>
